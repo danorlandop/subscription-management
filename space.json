@@ -1,0 +1,13 @@
+{
+  "description": "A subscription calendar for managing recurring subscriptions, showing what is due next and what is left to pay this month.",
+  "entry": "client/dist/index.html",
+  "name": "Subscription Calendar",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "subscription-calendar",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}
